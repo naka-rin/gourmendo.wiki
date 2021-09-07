@@ -6,8 +6,14 @@ Welcome to the gourmendo wiki!
 ### グルメ + レコメンド + 面倒を省くアプリ
 
 # 画面設計
-![](wiki/images/grumendo1.jpg)
-![](wiki/images/grumendo2.jpg)
+## ペーパー画面モック作成
+### @k4r1nt
 ![](wiki/images/pager-design-1.jpg)
 ![](wiki/images/pager-design-2.jpg)
+
+### @Joichiroh
 ![](wiki/images/paper-design-3.jpg)
+
+## ブラッシュアップ後
+![](wiki/images/grumendo1.jpg)
+![](wiki/images/grumendo2.jpg)
